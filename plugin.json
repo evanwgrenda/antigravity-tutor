@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-tutor",
+  "displayName": "Antigravity Tutor",
+  "version": "1.0.0",
+  "description": "Structured, hands-on Socratic tutor for mastering Google Antigravity — covering core workflows, customizations (skills, rules, hooks), plugins and MCP, multi-agent orchestration, browser and generative UI, and Antigravity surfaces (App 2.0, IDE, CLI, Python SDK).",
+  "author": "evanwgrenda",
+  "repository": "https://github.com/evanwgrenda/antigravity-tutor",
+  "suggestedPrompts": [
+    "Teach me Antigravity — start with a quick diagnostic",
+    "Quiz me on Antigravity customizations, plugins, and hooks",
+    "Run a hands-on Antigravity sandbox lab"
+  ]
+}
